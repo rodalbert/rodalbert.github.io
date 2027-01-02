@@ -44,7 +44,7 @@ Areas of interest:
 ### Pesca de Lazer Embarcada
 A community initiative focused on recreational boat fishing and maritime experiences along the Portuguese coast.
 
-[Visit the project](https://rodalbert.github.io/rodalbert/)
+[Visit the project](https://rodalbert.github.io/pesca-embarcada/)
 
 ### GitHub Projects
 Exploring programming, data, digital tools and practical applications of technology.
